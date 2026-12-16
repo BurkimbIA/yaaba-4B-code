@@ -1,7 +1,8 @@
 # yaaba-4B: training and evaluation code
 
-Code and measurements behind *yaaba-4B: Teaching a Small LLM Mooré with Fifteen
-Million Tokens* (AfriLang AI 2026). yaaba-4B is Qwen3-4B, continued-pretrained
+Code and measurements behind [*yaaba-4B: Teaching a Small LLM Mooré with Fifteen
+Million Tokens*](https://proceedings.mlr.press/v362/sawadogo26a.html) (AfriLang AI 2026,
+PMLR 362). yaaba-4B is Qwen3-4B, continued-pretrained
 on about 15 million tokens of Mooré (`mos`) and then instruction-tuned, with
 LoRA throughout.
 
@@ -83,13 +84,18 @@ measurements stay readable by the same code.
 ## Citation
 
 ```bibtex
-@inproceedings{sawadogo2026yaaba,
-  title     = {yaaba-4B: Teaching a Small LLM Moor{\'e} with Fifteen Million Tokens},
+@InProceedings{pmlr-v362-sawadogo26a,
+  title     = {{yaaba-4B}: Teaching a Small {LLM} Moor{é} with Fifteen Million Tokens},
   author    = {Sawadogo, Salif and Nikiema, Mahamadi and Kabor{\'e}, Josias and Oubda, David},
-  booktitle = {AfriLang AI 2026},
+  booktitle = {Proceedings of the AI for African Languages Conference 2026},
+  pages     = {80--96},
+  year      = {2026},
+  editor    = {Bainomugisha, Engineer and Mwebaze, Ernest and Nakatumba-Nabende, Joyce and Quinn, John and Muhanguzi, Joel Tibabwetiza},
+  volume    = {362},
   series    = {Proceedings of Machine Learning Research},
-  volume    = {314},
-  year      = {2026}
+  month     = {10 Dec},
+  publisher = {PMLR},
+  url       = {https://proceedings.mlr.press/v362/sawadogo26a.html}
 }
 ```
 
